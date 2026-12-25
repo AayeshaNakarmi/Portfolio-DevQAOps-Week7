@@ -1,4 +1,3 @@
-```yaml
 name: "Build and Push Docker Image"
 
 on:
@@ -21,4 +20,3 @@ jobs:
           docker push shooshooshoo/nginx:latest
         env:
           DOCKERHUB_PAT: ${{ secrets.DOCKERHUB_PAT }}
-```
